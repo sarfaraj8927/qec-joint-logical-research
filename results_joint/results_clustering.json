@@ -1,0 +1,116 @@
+{
+  "p=0.03": {
+    "BPonly": {
+      "block": 0.01375,
+      "Ewrong": 0.075
+    },
+    "GE": {
+      "block": 0.01375,
+      "Ewrong": 0.055
+    },
+    "OSD0": {
+      "block": 0.005,
+      "Ewrong": 0.026875
+    },
+    "ClustR1": {
+      "block": 0.005625,
+      "Ewrong": 0.031875
+    },
+    "ClustR2": {
+      "block": 0.005,
+      "Ewrong": 0.026875
+    },
+    "OSD0_meta": {
+      "mean_ms_per_call": 2.428577513746859,
+      "mean_cluster_vars": 0.0,
+      "fallback_rate": 0.0
+    },
+    "ClustR1_meta": {
+      "mean_ms_per_call": 4.271479260821182,
+      "mean_cluster_vars": 45.15384615384615,
+      "fallback_rate": 0.11538461538461539
+    },
+    "ClustR2_meta": {
+      "mean_ms_per_call": 8.860488151325486,
+      "mean_cluster_vars": 131.07692307692307,
+      "fallback_rate": 0.0
+    },
+    "p": 0.03
+  },
+  "p=0.05": {
+    "BPonly": {
+      "block": 0.0975,
+      "Ewrong": 0.5125
+    },
+    "GE": {
+      "block": 0.1025,
+      "Ewrong": 0.528125
+    },
+    "OSD0": {
+      "block": 0.068125,
+      "Ewrong": 0.37375
+    },
+    "ClustR1": {
+      "block": 0.0675,
+      "Ewrong": 0.375
+    },
+    "ClustR2": {
+      "block": 0.066875,
+      "Ewrong": 0.3675
+    },
+    "OSD0_meta": {
+      "mean_ms_per_call": 2.450249769826769,
+      "mean_cluster_vars": 0.0,
+      "fallback_rate": 0.0
+    },
+    "ClustR1_meta": {
+      "mean_ms_per_call": 5.394698515994679,
+      "mean_cluster_vars": 57.005780346820806,
+      "fallback_rate": 0.13872832369942195
+    },
+    "ClustR2_meta": {
+      "mean_ms_per_call": 9.087063121135653,
+      "mean_cluster_vars": 137.63005780346822,
+      "fallback_rate": 0.0
+    },
+    "p": 0.05
+  },
+  "p=0.07": {
+    "BPonly": {
+      "block": 0.32375,
+      "Ewrong": 1.843125
+    },
+    "GE": {
+      "block": 0.32875,
+      "Ewrong": 1.78125
+    },
+    "OSD0": {
+      "block": 0.24125,
+      "Ewrong": 1.3425
+    },
+    "ClustR1": {
+      "block": 0.255625,
+      "Ewrong": 1.4275
+    },
+    "ClustR2": {
+      "block": 0.2425,
+      "Ewrong": 1.350625
+    },
+    "OSD0_meta": {
+      "mean_ms_per_call": 2.57348624021688,
+      "mean_cluster_vars": 0.0,
+      "fallback_rate": 0.0
+    },
+    "ClustR1_meta": {
+      "mean_ms_per_call": 6.638257346201905,
+      "mean_cluster_vars": 65.3883495145631,
+      "fallback_rate": 0.16310679611650486
+    },
+    "ClustR2_meta": {
+      "mean_ms_per_call": 9.899417921059847,
+      "mean_cluster_vars": 141.72621359223302,
+      "fallback_rate": 0.0
+    },
+    "p": 0.07
+  }
+}
